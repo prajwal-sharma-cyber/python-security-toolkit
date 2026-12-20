@@ -54,3 +54,33 @@ This project demonstrates:
 ## Security Note
 
 Do not place passwords, API keys, credentials or private files in this repository.
+
+## Usage
+
+```bash
+python password_strength_checker.py   # educational password rating (never enter a real password)
+python file_hash_checker.py           # SHA-256 of a local file for integrity checks
+python log_analyser.py                # event counts + failed-login threshold alert
+```
+
+## Sample output
+
+```text
+Security Event Summary
+----------------------
+LOGIN_SUCCESS: 12
+LOGIN_FAILED: 5
+
+ALERT: Multiple failed login events detected.
+```
+
+## Tests
+
+```bash
+python -m pytest test_toolkit.py -q
+```
+
+## Skills demonstrated
+
+Python scripting, hashing and file integrity, CSV log analysis, threshold
+alerting, unit testing, defensive-security automation.
