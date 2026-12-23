@@ -18,6 +18,10 @@ Calculates a SHA-256 hash for a local file. Hashes can help verify file integrit
 
 Counts selected security events from a CSV log file.
 
+### 4. IOC Extractor
+
+Pulls indicators of compromise (URLs, IPs, domains, emails, file hashes) out of analyst notes or log excerpts, validates IPs, de-duplicates, and can defang them (`hxxps://bad[.]example`) for safe sharing in tickets. See [`docs/ioc-extractor.md`](docs/ioc-extractor.md).
+
 ## Technologies
 
 - Python 3
@@ -61,6 +65,7 @@ Do not place passwords, API keys, credentials or private files in this repositor
 python password_strength_checker.py   # educational password rating (never enter a real password)
 python file_hash_checker.py           # SHA-256 of a local file for integrity checks
 python log_analyser.py                # event counts + failed-login threshold alert
+python ioc_extractor.py sample_ioc_notes.txt --defang   # extract + defang IOCs
 ```
 
 ## Sample output
@@ -78,9 +83,9 @@ ALERT: Multiple failed login events detected.
 
 ```bash
 python -m pytest test_toolkit.py -q
+python -m pytest test_ioc_extractor.py -q
 ```
 
 ## Skills demonstrated
 
-Python scripting, hashing and file integrity, CSV log analysis, threshold
-alerting, unit testing, defensive-security automation.
+Python scripting, hashing and file integrity, CSV log analysis, threshold alerting, IOC extraction and defanging, unit testing, defensive-security automation.

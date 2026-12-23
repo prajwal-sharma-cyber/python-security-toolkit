@@ -1,0 +1,6 @@
+Synthetic analyst notes - all indicators are fictional / TEST-NET.
+User reported a lure linking to https://secure-login.example/verify and
+a mirror at http://198.51.100.66/payload. Sender was alerts@evil-sender.example.
+The host also resolved c2-node.example and beaconed to 203.0.113.10.
+Dropped file SHA-256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+An invalid address 999.10.1.1 in the ticket should be ignored.
