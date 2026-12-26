@@ -89,3 +89,15 @@ python -m pytest test_ioc_extractor.py -q
 ## Skills demonstrated
 
 Python scripting, hashing and file integrity, CSV log analysis, threshold alerting, IOC extraction and defanging, unit testing, defensive-security automation.
+
+## JWT inspector
+
+`jwt_inspector.py` decodes a JWT you already hold and flags risky
+configuration — `alg: none`, missing expiry, expired tokens, lifetimes over
+24 hours. It does not verify signatures. Notes:
+[`docs/jwt-inspector.md`](docs/jwt-inspector.md).
+
+```bash
+python jwt_inspector.py <token>
+python -m pytest test_jwt_inspector.py
+```
