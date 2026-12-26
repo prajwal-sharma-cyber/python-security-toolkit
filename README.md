@@ -4,6 +4,24 @@ A small collection of beginner-friendly Python utilities for learning practical 
 
 > These tools are designed for defensive learning and local analysis. They do not perform exploitation or unauthorised scanning.
 
+## How to access this project
+
+**Who it's for:** Beginners learning defensive Python automation, and IT support staff who want small local security utilities.
+
+**You need:** Python 3; standard library only (pytest only for tests).
+
+1. Open the repository on GitHub and read this README top to bottom — the sample output below shows what you should see.
+2. Clone it and run the included synthetic sample (no real data needed):
+
+```bash
+git clone https://github.com/prajwal-sharma-cyber/python-security-toolkit.git
+cd python-security-toolkit
+python log_analyser.py
+python ioc_extractor.py sample_ioc_notes.txt --defang
+```
+
+3. Compare your terminal output with **Sample output** below, then explore the linked `docs/` guides and run the tests (`python -m pytest -q` where tests are included).
+
 ## Tools
 
 ### 1. Password Strength Checker
@@ -33,14 +51,15 @@ Pulls indicators of compromise (URLs, IPs, domains, emails, file hashes) out of 
 ## Project Structure
 
 ```text
-03-python-security-toolkit/
+python-security-toolkit/
 ├── README.md
-├── tools/
-│   ├── password_strength_checker.py
-│   ├── file_hash_checker.py
-│   └── log_analyser.py
-└── examples/
-    └── sample_security_events.csv
+├── password_strength_checker.py
+├── file_hash_checker.py
+├── log_analyser.py
+├── ioc_extractor.py
+├── jwt_inspector.py
+├── sample_ioc_notes.txt
+└── sample_security_events.csv
 ```
 
 ## Learning Outcomes
