@@ -120,3 +120,15 @@ configuration — `alg: none`, missing expiry, expired tokens, lifetimes over
 python jwt_inspector.py <token>
 python -m pytest test_jwt_inspector.py
 ```
+
+## Hash identifier
+
+`hash_identifier.py` identifies a hash string's likely format (MD5/NTLM,
+SHA family, bcrypt, Argon2, Unix crypt) for triage and policy checks —
+format only, no cracking, ambiguity stated honestly. Notes:
+[`docs/hash-identifier.md`](docs/hash-identifier.md).
+
+```bash
+python hash_identifier.py 5d41402abc4b2a76b9719d911017c592
+python -m pytest test_hash_identifier.py
+```
