@@ -132,3 +132,17 @@ format only, no cracking, ambiguity stated honestly. Notes:
 python hash_identifier.py 5d41402abc4b2a76b9719d911017c592
 python -m pytest test_hash_identifier.py
 ```
+
+## IOC refang + validator
+
+`ioc_refang.py` turns defanged indicators from reports (`hxxp://`,
+`185[.]10[.]2[.]3`, `user[@]example[.]com`) back into usable values and
+validates/classifies them (URL/IPv4/domain/email/hash) for SIEM searches
+and blocklists — offline, nothing is visited. Notes:
+[`docs/ioc-refang.md`](docs/ioc-refang.md).
+
+```bash
+python ioc_refang.py "hxxp://bad[.]example/login" "185[.]10[.]2[.]3"
+python -m pytest test_ioc_refang.py
+```
+Sample output: `url     valid=True  http://bad.example/login`
